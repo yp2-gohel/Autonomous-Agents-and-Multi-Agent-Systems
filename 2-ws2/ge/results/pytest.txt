@@ -1,0 +1,58 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.6, pytest-8.3.2, pluggy-1.6.0 -- C:\Users\Acer\AppData\Local\Programs\Python\Python312\python.exe
+rootdir: C:\Users\Acer\Desktop\aamas-2627-portfolio-main\2-ws2\ge
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-3.7.1, langsmith-0.3.45, asyncio-0.23.8
+asyncio: mode=Mode.STRICT
+collecting ... collected 47 items
+
+tests/test_a_star_core.py::TestAStarAgent::test_initialization SKIPPED   [  2%]
+tests/test_a_star_core.py::TestAStarAgent::test_calculate_step_cost PASSED [  4%]
+tests/test_a_star_core.py::TestAStarAgent::test_heuristic_distance_manhattan PASSED [  6%]
+tests/test_a_star_core.py::TestAStarAgent::test_heuristic_distance_euclidean PASSED [  8%]
+tests/test_a_star_core.py::TestAStarAgent::test_find_path_simple PASSED  [ 10%]
+tests/test_a_star_core.py::TestAStarAgent::test_find_path_no_path PASSED [ 12%]
+tests/test_a_star_core.py::TestAStarAgent::test_get_action_no_goals PASSED [ 14%]
+tests/test_a_star_core.py::TestAStarAgent::test_get_action_with_path PASSED [ 17%]
+tests/test_a_star_core.py::TestAStarAgent::test_preprocess_observation PASSED [ 19%]
+tests/test_a_star_todos.py::test_todo_1_step_cost_calculation PASSED     [ 21%]
+tests/test_a_star_todos.py::test_todo_2_heuristic_distance_calculation PASSED [ 23%]
+tests/test_a_star_todos.py::test_todo_3_core_a_star_search PASSED        [ 25%]
+tests/test_a_star_todos.py::test_todo_4_action_selection PASSED          [ 27%]
+tests/test_a_star_todos.py::test_todo_5_observation_preprocessing PASSED [ 29%]
+tests/test_a_star_todos.py::test_all_todos_implemented SKIPPED (Meta...) [ 31%]
+tests/test_edge_cases.py::test_empty_next_mask_finite_update PASSED      [ 34%]
+tests/test_edge_cases.py::test_terminal_no_bootstrap_and_file_roundtrip PASSED [ 36%]
+tests/test_edge_cases.py::test_invalid_parameters PASSED                 [ 38%]
+tests/test_edge_cases.py::test_astar_replans_after_deviation PASSED      [ 40%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_initialization PASSED [ 42%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_action_training_explore PASSED [ 44%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_action_training_exploit PASSED [ 46%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_action_inference PASSED [ 48%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_action_with_action_mask PASSED [ 51%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_action_with_action_mask_explore PASSED [ 53%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_update_terminal_state PASSED [ 55%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_update_non_terminal_state PASSED [ 57%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_update_with_action_mask_next PASSED [ 59%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_epsilon_decay PASSED [ 61%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_epsilon_min_clamping PASSED [ 63%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_get_state PASSED [ 65%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_set_state PASSED [ 68%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_set_state_shape_mismatch PASSED [ 70%]
+tests/test_q_learning_core.py::TestQLearningAgent::test_preprocess_observation SKIPPED [ 72%]
+tests/test_q_learning_core.py::TestTrainAgent::test_train_agent_basic SKIPPED [ 74%]
+tests/test_q_learning_core.py::TestTrainAgent::test_train_agent_with_update SKIPPED [ 76%]
+tests/test_q_learning_core.py::TestTrainAgent::test_train_agent_success_detection SKIPPED [ 78%]
+tests/test_q_learning_core.py::TestTrainAgent::test_train_agent_progress_reporting SKIPPED [ 80%]
+tests/test_q_learning_core.py::TestQLearningIntegration::test_q_learning_training_loop SKIPPED [ 82%]
+tests/test_q_learning_todos.py::test_todo_1_initialize_q_table_and_hyperparameters PASSED [ 85%]
+tests/test_q_learning_todos.py::test_todo_2_epsilon_greedy_action_selection PASSED [ 87%]
+tests/test_q_learning_todos.py::test_todo_3_compute_q_learning_target_value PASSED [ 89%]
+tests/test_q_learning_todos.py::test_todo_4_apply_td_update_to_q_table PASSED [ 91%]
+tests/test_q_learning_todos.py::test_todo_5_decay_epsilon_with_lower_bound PASSED [ 93%]
+tests/test_q_learning_todos.py::test_todo_6_serialize_agent_state_for_saving PASSED [ 95%]
+tests/test_q_learning_todos.py::test_todo_7_restore_agent_state_from_saved_dict PASSED [ 97%]
+tests/test_q_learning_todos.py::test_all_todos_implemented SKIPPED (...) [100%]
+
+======================== 38 passed, 9 skipped in 4.93s ========================
