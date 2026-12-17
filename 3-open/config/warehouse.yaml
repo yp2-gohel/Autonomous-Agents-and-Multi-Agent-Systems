@@ -1,0 +1,7 @@
+width: 12
+height: 10
+robots: 3
+tasks: 12
+seed: 42
+max_steps: 1000
+obstacles: [[5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [5, 7]]

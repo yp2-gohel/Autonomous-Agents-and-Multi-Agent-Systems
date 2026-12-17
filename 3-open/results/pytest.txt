@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.6, pytest-8.3.2, pluggy-1.6.0 -- C:\Users\Acer\AppData\Local\Programs\Python\Python312\python.exe
+rootdir: C:\Users\Acer\Desktop\aamas-2627-portfolio-main\3-open
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-3.7.1, langsmith-0.3.45, asyncio-0.23.8
+asyncio: mode=Mode.STRICT
+collecting ... collected 3 items
+
+tests/test_warehouse.py::test_deliveries_and_collisions PASSED           [ 33%]
+tests/test_warehouse.py::test_obstacles PASSED                           [ 66%]
+tests/test_warehouse.py::test_invalid PASSED                             [100%]
+
+============================== 3 passed in 0.09s ==============================
