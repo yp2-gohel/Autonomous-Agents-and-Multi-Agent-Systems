@@ -1,0 +1,36 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.6, pytest-8.3.2, pluggy-1.6.0 -- C:\Users\Acer\AppData\Local\Programs\Python\Python312\python.exe
+rootdir: C:\Users\Acer\Desktop\aamas-2627-portfolio-main\1-ws1\llm
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-3.7.1, langsmith-0.3.45, asyncio-0.23.8
+asyncio: mode=Mode.STRICT
+collecting ... collected 25 items
+
+tests/test_bridge_wf.py::TestDocScreeningOfficer::test_screening_officer_returns_insights PASSED [  4%]
+tests/test_bridge_wf.py::TestScreeningChecker::test_screening_checker_returns_result[strong_insights] PASSED [  8%]
+tests/test_bridge_wf.py::TestScreeningChecker::test_screening_checker_returns_result[weak_insights] PASSED [ 12%]
+tests/test_bridge_wf.py::TestRouteScreeningTask::test_route_screening_task_returns_correct_route[Strong-Accepted] PASSED [ 16%]
+tests/test_bridge_wf.py::TestRouteScreeningTask::test_route_screening_task_returns_correct_route[Weak-Rejected + Feedback] PASSED [ 20%]
+tests/test_bridge_wf.py::TestOrchestrator::test_orchestrator_returns_classified_conditions PASSED [ 24%]
+tests/test_bridge_wf.py::TestAssignSpecialists::test_assign_specialists_creates_sends PASSED [ 28%]
+tests/test_bridge_wf.py::TestWorkflowCreation::test_create_bridge_assessment_workflow_returns_compiled_graph PASSED [ 32%]
+tests/test_bridge_wf_todos.py::test_todo_1_state_definitions PASSED      [ 36%]
+tests/test_bridge_wf_todos.py::test_todo_2_define_key_agents PASSED      [ 40%]
+tests/test_bridge_wf_todos.py::test_todo_3_add_nodes_to_workflow PASSED  [ 44%]
+tests/test_bridge_wf_todos.py::test_todo_4_add_simple_edges_to_workflow PASSED [ 48%]
+tests/test_bridge_wf_todos.py::test_todo_5_add_conditional_edges PASSED  [ 52%]
+tests/test_bridge_wf_todos.py::test_todo_6_load_inspection_reports PASSED [ 56%]
+tests/test_bridge_wf_todos.py::test_todo_7_run_workflow PASSED           [ 60%]
+tests/test_oracle_wf.py::TestLLMEvaluator::test_evaluator_returns_correct_grade PASSED [ 64%]
+tests/test_oracle_wf.py::TestRouteTask::test_route_task_returns_correct_route[Correct-Accepted] PASSED [ 68%]
+tests/test_oracle_wf.py::TestRouteTask::test_route_task_returns_correct_route[Incorrect-Rejected + Feedback] PASSED [ 72%]
+tests/test_oracle_wf.py::TestWorkflowCreation::test_create_oracle_workflow_returns_compiled_graph PASSED [ 76%]
+tests/test_wf_utils.py::TestLoadConfig::test_load_config_returns_dict PASSED [ 80%]
+tests/test_wf_utils.py::TestReadDocs::test_read_docs_returns_list_of_tuples PASSED [ 84%]
+tests/test_wf_utils.py::TestGetFormat::test_get_format_returns_format_dict PASSED [ 88%]
+tests/test_wf_utils.py::TestSavePng::test_save_png_creates_output_file PASSED [ 92%]
+tests/test_workflow_execution.py::test_mock_graph_execution_and_retry PASSED [ 96%]
+tests/test_workflow_execution.py::test_rejection_bound PASSED            [100%]
+
+============================= 25 passed in 10.75s =============================

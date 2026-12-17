@@ -1,0 +1,33 @@
+{
+  "attempts": 2,
+  "docs": "MOCK ONLY",
+  "task": "Synthetic routing test",
+  "insights": "MOCK ONLY: synthetic workflow output",
+  "result": "Strong",
+  "rationale": "MOCK accepted",
+  "classified_condition_list": [
+    {
+      "condition_details": "MOCK ONLY",
+      "perspective": "Surface",
+      "section": "fixture"
+    },
+    {
+      "condition_details": "MOCK ONLY",
+      "perspective": "Drainage",
+      "section": "fixture"
+    }
+  ],
+  "condition": [
+    {
+      "summary_condition": "MOCK ONLY",
+      "perspective": "fixture",
+      "rating_condition": "1"
+    },
+    {
+      "summary_condition": "MOCK ONLY",
+      "perspective": "fixture",
+      "rating_condition": "1"
+    }
+  ],
+  "final_report": "MOCK ONLY: synthetic workflow output"
+}
