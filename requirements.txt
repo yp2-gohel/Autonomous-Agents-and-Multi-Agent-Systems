@@ -1,0 +1,14 @@
+aamaslib
+--extra-index-url https://uwe-csai.github.io/aamas-resources.github.io/simple
+langchain-google-genai==2.1.11
+langgraph==0.6.4
+pyyaml
+rich
+pytest
+# Compatible versions for the supplied 2025 LangChain integration
+langchain-core==0.3.75
+langsmith==0.3.45
+google-ai-generativelanguage==0.7.0
+numpy
+matplotlib
+imageio

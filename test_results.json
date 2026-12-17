@@ -1,0 +1,18 @@
+[
+  {
+    "suite": "1-ws1/ca",
+    "exit_code": 0
+  },
+  {
+    "suite": "1-ws1/llm",
+    "exit_code": 0
+  },
+  {
+    "suite": "2-ws2/ge",
+    "exit_code": 0
+  },
+  {
+    "suite": "3-open",
+    "exit_code": 0
+  }
+]
